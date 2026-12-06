@@ -1,10 +1,10 @@
 ---
-title: The workflow is the unit of AI economics
+title: A cheaper token doesn’t mean cheaper work
 theme: AI economics
 order: 1
 summary: The price of a token is the wrong unit. What matters is the full cost of a completed, useful task and what it produced.
 started: 2026-11-01
-updated: 2026-11-14
+updated: 2026-12-06
 status: Working draft
 replaces: [tokens-cheaper-bills-dont, ai-repeats-the-cloud-arc]
 related: [arbitrage-window, agentic-operations-research]

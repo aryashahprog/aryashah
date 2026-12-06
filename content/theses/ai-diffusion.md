@@ -4,7 +4,7 @@ theme: Agents and enterprise systems
 order: 0
 summary: "AI companies may start in data, models or deployment, but more of them end up selling the same thing: a change in how work gets done."
 started: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-06
 word_limit: 700
 related: [agent-memory-history, workflow-economics]
 ---
@@ -19,7 +19,7 @@ That’s what I mean by AI diffusion. Taking what the models can do and getting 
 <figcaption>Different starting points, a similar destination. The axes are illustrative, not measured market values. <a href="/theses/ai-diffusion/ai-transformation-convergence.jpg">Open full size</a></figcaption>
 </figure>
 
-## Different starting points. A similar destination.
+## A lot of these companies are ending up in the same room
 
 Businesses across data, post-training and inference can move toward enterprise AI transformation. Selling to a few labs can fund the move into a much broader customer base.
 
@@ -37,7 +37,7 @@ I think the direction makes sense. A data business can build relationships, cred
 
 The destination might look similar. The work required to get there can be very different.
 
-## The hard part lives inside the workflow
+## The hard part starts after the demo
 
 Take a finance team closing the books. Connecting a model to its documents is one step. Getting it to understand why a particular adjustment happens every quarter is another. So is knowing who can approve it and what evidence the auditor needs.
 
@@ -72,4 +72,3 @@ Services can get a company close to the problem. The opportunity is turning what
 
 I’d rethink this if general assistants start handling these workflows with little setup, or if deployment businesses keep adding people at the same rate as revenue. Being close to the customer matters. Building a business that gets better at serving them matters more.
 
-**The next wave is getting intelligence to work inside the business. That’s the diffusion opportunity.**
