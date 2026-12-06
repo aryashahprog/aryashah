@@ -33,6 +33,6 @@ experience:
     description: Built Cyprus’s first AR shopping experience, letting customers see products in their own space before buying.
     visual: ar
 ---
-I’m curious about what makes people actually use new technology. I [write about that here](/theses/).
+Building products, working with large companies, and researching startups have all made me interested in the same thing: spotting change early and understanding what happens when people and businesses have to adapt. I [write about that here](/theses/).
 
 Always happy to hear from you.
