@@ -17,6 +17,10 @@
     "page": "https://engage.vc/",
     "asset": "https://engage.vc/wp-content/uploads/2020/06/engage_logo.svg"
   },
+  "ibm.svg": {
+    "page": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
+  },
   "perplexity.svg": {
     "page": "https://www.perplexity.ai/hub/brand",
     "asset": "https://frontend-cdn.perplexity.ai/_agi_assets/marketing/hub/brand/logos/2026-10-08/perplexity-wordmark-offblack.svg"

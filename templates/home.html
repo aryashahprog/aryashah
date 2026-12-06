@@ -24,7 +24,12 @@
       {% if item.url %}<a class="pill" href="{{ item.url }}">{{ item.link_label }} <span aria-hidden="true">{{ item.url | link_arrow }}</span></a>{% endif %}
       {% if item.visual == "research" and page.preprint %}<p class="research-mention">I also co-authored a <a href="{{ page.preprint.url }}">{{ page.preprint.title }} <span aria-hidden="true">{{ page.preprint.url | link_arrow }}</span></a>.</p>{% endif %}
     </div>
-    {% if item.visual == "ventures" %}
+    {% if item.visual == "ibm" %}
+    <a class="work-visual ibm-visual" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit IBM (opens in a new tab)">
+      <img src="/brands/ibm.svg" alt="IBM" width="1075" height="401" loading="lazy">
+      <span aria-hidden="true">↗</span>
+    </a>
+    {% elif item.visual == "ventures" %}
     <div class="organization-gallery">
       <a class="organization-card" href="https://techsquareventures.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Tech Square Ventures (opens in a new tab)">
         <div class="organization-photo"><img src="/brands/tech-square-team.webp" alt="The Tech Square Ventures team" width="1000" height="667" loading="lazy"></div>

@@ -6,9 +6,13 @@ preprint:
   title: publication on personalizing lip-reading models
   url: /research/
 experience:
-  - label: Now
+  - label: Incoming · Feb–May 2027
+    title: IBM
+    description: Tech Sales Co-op.
+    visual: ibm
+  - label: Previously
     title: Tech Square Ventures & Engage
-    description: I’m an Investments and Insights Analyst, researching enterprise technology, where startups fit and what businesses will pay for.
+    description: Investments and Insights Analyst researching enterprise technology, where startups fit and what businesses will pay for.
     visual: ventures
   - label: Previously
     title: University Growth Fund

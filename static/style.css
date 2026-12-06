@@ -61,6 +61,10 @@ li + li { margin-top: 0.4em; }
 .pill:active { transform: translateY(1px); }
 .experience .pill { margin-top: 28px; }
 .work-visual { aspect-ratio: 16 / 10; border: 1px solid var(--line); border-radius: 14px; display: flex; justify-content: center; align-items: center; overflow: hidden; background: #fafafa; }
+.ibm-visual { position: relative; background: #fff; transition: border-color 180ms, box-shadow 180ms; }
+.ibm-visual:hover { border-color: #c6cbd1; box-shadow: 0 8px 24px #00000008; }
+.ibm-visual img { display: block; width: min(52%, 240px); height: auto; }
+.ibm-visual span { position: absolute; right: 24px; bottom: 20px; color: var(--muted); font-size: 20px; }
 .organization-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .organization-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; background: #fff; transition: border-color 180ms, box-shadow 180ms; }
 .organization-card:hover { color: var(--ink); border-color: #c6cbd1; box-shadow: 0 8px 24px #00000008; }
