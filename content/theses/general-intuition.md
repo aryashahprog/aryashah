@@ -20,6 +20,11 @@ It almost looked impatient.
 
 I keep coming back to a question. Before Skydive found the speed setting, did it already suspect there’d be one?
 
+<figure>
+<img src="/theses/general-intuition/josh.png" width="1250" height="1272" alt="Josh Gruenstein’s Skydive test with four camera views, arm controls and a slider set to 40 millimeters per click.">
+<figcaption>In Josh Gruenstein’s separate cube test, the slider sets the distance per click. At 40 mm, the arm can cross 20 cm in five clicks. At 10 mm, it takes twenty.</figcaption>
+</figure>
+
 ## You’ve probably done this before
 
 Imagine you’re playing a city-building game for the first time. You lay out a few roads, zone a couple of blocks and wait for people to move in.
@@ -52,6 +57,11 @@ DeepMind’s RT-2 had learned from images and text on the web alongside robot de
 What I like about the rock example is that you could learn what makes a good hammer from a picture. I’m curious about the things you might learn better by playing.
 
 In a game, you can change a setting, see what happens and undo it. Do that across enough games and maybe you get pretty good at figuring out which parts of a new environment you can control.
+
+<figure>
+<video id="clip" width="1024" height="576" controls playsinline muted preload="none" style="width:100%;height:auto;display:block" poster="https://mira-wm.com/media/hero-v2.jpg" src="https://mira-wm.com/media/hero-v2.mp4" aria-label="MIRA multiplayer Rocket League world model demonstration"></video>
+<figcaption>MIRA learned from 10,000 hours of bots playing Rocket League. It predicts what happens next from four players’ inputs. Can that skill carry over to a robot? <a href="https://mira-wm.com/blog-post/">General Intuition and Kyutai, in collaboration with Epic Games</a> · <a href="https://mira-wm.com/media/hero-v2.mp4">Open video</a></figcaption>
+</figure>
 
 ## How much of that carries over?
 
