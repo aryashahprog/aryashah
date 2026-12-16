@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" font-family="system-ui,sans-serif" font-size="18" fill="#202923">
+<rect width="600" height="190" fill="#f4f5f2" rx="6"/>
+<text x="30" y="42" font-weight="bold">Success in scenarios the robot hadn’t seen</text>
+<text x="30" y="93">RT-1</text><text x="30" y="147">RT-2</text>
+<path fill="#e2e6e1" d="M95 68h475v36H95zM95 122h475v36H95z"/>
+<rect x="95" y="68" width="152" height="36" fill="#53645b"/>
+<rect x="95" y="122" width="294.5" height="36" fill="#116b52"/>
+<g fill="white" text-anchor="middle"><text x="171" y="93">32%</text><text x="242.25" y="147">62%</text></g>
+</svg>
