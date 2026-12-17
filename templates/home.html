@@ -24,9 +24,9 @@
       {% if item.url %}<a class="pill" href="{{ item.url }}">{{ item.link_label }} <span aria-hidden="true">{{ item.url | link_arrow }}</span></a>{% endif %}
       {% if item.visual == "research" and page.preprint %}<p class="research-mention">I also co-authored a <a href="{{ page.preprint.url }}">{{ page.preprint.title }} <span aria-hidden="true">{{ page.preprint.url | link_arrow }}</span></a>.</p>{% endif %}
     </div>
-    {% if item.visual == "ibm" %}
-    <a class="work-visual ibm-visual" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit IBM (opens in a new tab)">
-      <img src="/brands/ibm.svg" alt="IBM" width="1075" height="401" loading="lazy">
+    {% if item.visual == "4earth" %}
+    <a class="work-visual earth-visual" href="https://www.4earth.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit 4Earth (opens in a new tab)">
+      <img src="/brands/4earth.png" alt="4Earth" width="291" height="191" loading="lazy">
       <span aria-hidden="true">↗</span>
     </a>
     {% elif item.visual == "ventures" %}

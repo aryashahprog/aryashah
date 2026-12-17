@@ -6,10 +6,10 @@ preprint:
   title: publication on personalizing lip-reading models
   url: /research/
 experience:
-  - label: Incoming · Feb–May 2027
-    title: IBM
-    description: Tech Sales Co-op.
-    visual: ibm
+  - label: Now
+    title: 4Earth
+    description: Business Systems & Chief of Staff Intern
+    visual: 4earth
   - label: Previously
     title: Tech Square Ventures & Engage
     description: Investments and Insights Analyst researching enterprise technology, where startups fit and what businesses will pay for.
