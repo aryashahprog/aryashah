@@ -23,7 +23,7 @@ experience:
     visual: research
     url: /research/prematurity-brain-cognition/
     link_label: View research
-  - title: Events management startup
+  - title: Events startup
     description: Founded an events management startup and ran a pilot with DoorDash.
     visual: startup
   - title: Coca-Cola
@@ -33,6 +33,6 @@ experience:
     description: Built Cyprus’s first AR shopping experience, letting customers see products in their own space before buying.
     visual: ar
 ---
-Building products, working with large companies, and researching startups have all made me interested in the same thing: spotting change early and understanding what happens when people and businesses have to adapt. I [write about that here](/theses/).
+I like figuring out how things work, why they change, and what might come next. Sometimes I [write about it](https://aryashah0.com/theses/).
 
 Always happy to hear from you.
