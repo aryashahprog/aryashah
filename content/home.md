@@ -8,7 +8,7 @@ preprint:
 experience:
   - label: Now
     title: 4Earth
-    description: Business Systems & Chief of Staff Intern
+    description: Member of Technical Staff, Strategy and Ops
     visual: 4earth
   - label: Previously
     title: Tech Square Ventures & Engage
