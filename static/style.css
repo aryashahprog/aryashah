@@ -296,3 +296,12 @@ sub { top: 0.4em; }
   .article-header { padding-top: 0; }
   .article-body { max-width: none; }
 }
+
+.thesis .post { font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
+.thesis .post p { margin: 12px 0; }
+.thesis .post summary { cursor: pointer; color: var(--muted); }
+.thesis .post img, .thesis .post video { display: block; width: 100%; height: auto; max-width: none; margin: 16px 0 0; border-radius: 8px; }
+.thesis .economics { width: 100%; border-collapse: collapse; font-size: clamp(14px, 3vw, 18px); font-variant-numeric: tabular-nums; margin-block: 28px; }
+.economics th, .economics td { padding: 10px 0 10px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+.economics th:first-child { padding-left: 0; text-align: left; }
+.economics tbody th { font-weight: normal; }
